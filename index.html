@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Join LOOT SQUAD Telegram</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#141212;
+    --card:#1c1a1a;
+    --accent:#ff5b36;
+    --muted:#bdbdbd;
+  }
+  html,body{height:100%;margin:0;font-family:'Poppins',sans-serif;}
+  body{
+    background:#141212;
+    display:flex;justify-content:center;align-items:flex-start;
+    padding:30px 15px;
+    color:#fff;
+  }
+  .container{
+    width:100%;max-width:420px;
+    background:#1c1a1a;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 25px rgba(255,91,54,0.2);
+  }
+  .avatar{
+    width:140px;height:140px;
+    border-radius:50%;
+    border:5px solid #ff5b36;
+    overflow:hidden;
+    margin:0 auto 15px;
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover;}
+  .title{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+  .subtitle{
+    color:#ff5b36;
+    font-weight:600;
+    margin-bottom:10px;
+  }
+  .desc{
+    color:#ccc;
+    font-size:13px;
+    margin-bottom:20px;
+  }
+  .join-btn{
+    display:block;
+    width:100%;
+    background:#ff5b36;
+    color:#000;
+    font-weight:700;
+    border:none;
+    border-radius:12px;
+    padding:13px 0;
+    margin-bottom:12px;
+    text-decoration:none;
+    font-size:15px;
+    box-shadow:0 0 20px rgba(255,91,54,0.3);
+    transition:0.2s;
+  }
+  .join-btn:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 25px rgba(255,91,54,0.5);
+  }
+  .timer-card{
+    border:1px solid rgba(255,91,54,0.3);
+    border-radius:15px;
+    padding:15px;
+    margin-top:10px;
+  }
+  .timer-title{
+    color:#ff5b36;
+    font-weight:600;
+    margin-bottom:10px;
+  }
+  .timer-grid{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+  }
+  .timer-item{
+    background:rgba(0,0,0,0.6);
+    border:1px solid #ff5b36;
+    border-radius:10px;
+    width:80px;height:80px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+  }
+  .time-value{
+    color:#ff5b36;
+    font-size:26px;
+    font-weight:700;
+  }
+  .time-label{
+    color:#ccc;
+    font-size:12px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="avatar">
+      <img src="https://i.ibb.co/99Hkz2Sh/IMG-20251031-182204-926.jpg" alt="Akash Chupra">
+    </div>
+    <div class="title">AKASH NUMBER SURE SHORT CHANEL</div>
+    <div class="subtitle">Recover all your Losses<br>Get 95% accurate Shots 🔥</div>
+    <div class="desc">Join my exclusive Telegram group for premium tips, updates & more excitement!</div>
+
+    <!-- First Telegram -->
+    <a href="https://t.me/+jt7sag6W0Tg3ZTg1" target="_blank" class="join-btn">Join Channel 1</a>
+
+    <!-- Second Telegram -->
+    <a href="https://t.me/+OBMgKpQ9vCxhMTE1" target="_blank" class="join-btn">Join Channel 2</a>
+
+    <div class="timer-card">
+      <div class="timer-title">⚡ Offer Ends In ⚡</div>
+      <div class="timer-grid">
+        <div class="timer-item">
+          <div class="time-value" id="hours">00</div>
+          <div class="time-label">Hours</div>
+        </div>
+        <div class="timer-item">
+          <div class="time-value" id="minutes">58</div>
+          <div class="time-label">Minutes</div>
+        </div>
+        <div class="timer-item">
+          <div class="time-value" id="seconds">55</div>
+          <div class="time-label">Seconds</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+let h=0,m=58,s=55;
+function pad(n){return n.toString().padStart(2,'0');}
+function tick(){
+  if(s>0)s--;
+  else if(m>0){m--;s=59;}
+  else if(h>0){h--;m=59;s=59;}
+  else {h=0;m=0;s=0;clearInterval(int);}
+  document.getElementById("hours").textContent=pad(h);
+  document.getElementById("minutes").textContent=pad(m);
+  document.getElementById("seconds").textContent=pad(s);
+}
+tick();
+let int=setInterval(tick,1000);
+</script>
+</body>
+</html>
